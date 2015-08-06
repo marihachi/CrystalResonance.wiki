@@ -1,1 +1,1 @@
-Welcome to the CrystalResonance wiki!
+[GameSystem](https://github.com/marihachi/CrystalResonance/wiki/GameSystem)に考えをまとめてあります
